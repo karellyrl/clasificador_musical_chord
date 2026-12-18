@@ -1,0 +1,53 @@
+{
+  "cancion": "035296.mp3",
+  "genero": "Folk",
+  "caracteristicas": {
+    "duracion": 29.976598639455784,
+    "bpm": 143.5546875,
+    "energia": 0.08948829770088196,
+    "centroide": 872.1949282889688,
+    "mfcc": [
+      -233.7666778564453,
+      166.284423828125,
+      2.833162546157837,
+      31.864421844482422,
+      7.2983317375183105,
+      11.76114559173584,
+      -0.015811888501048088,
+      -2.872899293899536,
+      -5.988708019256592,
+      -4.285714149475098,
+      -7.901697635650635,
+      -6.174935817718506,
+      -7.870774745941162
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "035296.mp3",
+      "genero": "Electronic",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "112975.mp3",
+      "genero": "Instrumental",
+      "distancia": 1.596581939888566
+    },
+    {
+      "cancion": "016334.mp3",
+      "genero": "International",
+      "distancia": 1.6152837459294513
+    },
+    {
+      "cancion": "038834.mp3",
+      "genero": "International",
+      "distancia": 1.650230274334089
+    },
+    {
+      "cancion": "087096.mp3",
+      "genero": "Instrumental",
+      "distancia": 1.8066004545792957
+    }
+  ],
+  "cache_local": "SIN_CACHE"
+}

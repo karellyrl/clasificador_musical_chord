@@ -1,0 +1,53 @@
+{
+  "cancion": "030636.mp3",
+  "genero": "Experimental",
+  "caracteristicas": {
+    "duracion": 30.002721088435376,
+    "bpm": 99.38401442307692,
+    "energia": 0.01681225188076496,
+    "centroide": 5074.78078284621,
+    "mfcc": [
+      -329.453369140625,
+      -5.301480770111084,
+      17.399763107299805,
+      22.160953521728516,
+      2.318425178527832,
+      7.799023151397705,
+      -6.122297763824463,
+      8.269525527954102,
+      14.476591110229492,
+      8.01414966583252,
+      5.678694725036621,
+      5.197449684143066,
+      -5.065243721008301
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "030636.mp3",
+      "genero": "Experimental",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "058053.mp3",
+      "genero": "Experimental",
+      "distancia": 3.194170533180094
+    },
+    {
+      "cancion": "038901.mp3",
+      "genero": "Experimental",
+      "distancia": 3.4614434997954677
+    },
+    {
+      "cancion": "057344.mp3",
+      "genero": "Experimental",
+      "distancia": 3.661084622314749
+    },
+    {
+      "cancion": "085038.mp3",
+      "genero": "Electronic",
+      "distancia": 3.667019255226634
+    }
+  ],
+  "cache_local": "SIN_CACHE"
+}

@@ -1,0 +1,53 @@
+{
+  "cancion": "045475.mp3",
+  "genero": "International",
+  "caracteristicas": {
+    "duracion": 29.976598639455784,
+    "bpm": 184.5703125,
+    "energia": 0.07571127265691757,
+    "centroide": 1670.1718762587045,
+    "mfcc": [
+      -176.4454345703125,
+      124.69682312011719,
+      -3.7825026512145996,
+      37.33519744873047,
+      9.531057357788086,
+      7.026795387268066,
+      -0.9904512166976929,
+      3.766639471054077,
+      -0.6545148491859436,
+      4.602205276489258,
+      -2.240232467651367,
+      5.29741907119751,
+      -2.1512911319732666
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "045475.mp3",
+      "genero": "Rock",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "118087.mp3",
+      "genero": "Experimental",
+      "distancia": 1.1883369368691414
+    },
+    {
+      "cancion": "004096.mp3",
+      "genero": "International",
+      "distancia": 1.431073374078057
+    },
+    {
+      "cancion": "011681.mp3",
+      "genero": "International",
+      "distancia": 1.5570970511495064
+    },
+    {
+      "cancion": "011671.mp3",
+      "genero": "International",
+      "distancia": 1.5962693819268767
+    }
+  ],
+  "cache_local": "SIN_CACHE"
+}

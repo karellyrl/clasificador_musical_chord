@@ -1,9 +1,14 @@
 #Referencia: https://scikit-learn.org/stable/modules/neighbors.html
 
+import json
+import hashlib
+import requests
+from tempfile import TemporaryDirectory
+from chord_cliente import recuperar_archivo, subir_archivo
 import joblib
 import pandas as pd
 from pathlib import Path
-from time import perf_counter
+from time import perf_counter, time_ns
 from procesamiento_audio import analizar_audio
 from clasificador import crear_vector
 from cache import Cache
@@ -16,10 +21,11 @@ def cargar_modelo():
 
 
 #Consultar una cancion con o sin cache
-def consultar(ruta, modelo, escalador, entrenamiento, cache=None):
+def consultar(ruta, modelo, escalador, entrenamiento, cache=None, clave=None):
     inicio = perf_counter()
     #Usar la ruta absoluta como clave
-    clave = str(Path(ruta).resolve())
+    if clave is None:
+        clave = str(Path(ruta).resolve())
     caracteristicas = None
     estado = 'SIN_CACHE'
     if cache is not None:
@@ -56,16 +62,57 @@ def main():
     while True:
         opcion = input('\n1. Consultar cancion\n2. Estadisticas\n3. Salir\nOpcion: ')
         if opcion == '1':
-            ruta = input('Ruta: ').strip()
-            if not Path(ruta).is_file():
-                print('La cancion no existe')
+            nombre = input('Nombre de la cancion: ').strip()
+            if not nombre or Path(nombre).name != nombre or not nombre.lower().endswith('.mp3'):
+                print('Ingresa solo el nombre del MP3')
                 continue
-            datos, genero, similares, estado, tiempo = consultar(ruta, modelo, escalador, entrenamiento, cache)
-            print(estado, '\nGenero:', genero)
-            for nombre in ['duracion', 'bpm', 'energia', 'centroide']:
-                print(nombre, ':', round(datos[nombre], 4))
-            print(similares.to_string(index=False))
-            print('Tiempo (s):', tiempo)
+            try:
+                inicio = perf_counter()
+                with TemporaryDirectory() as carpeta:
+                    ruta = Path(carpeta) / nombre
+                    info = recuperar_archivo(nombre, ruta)
+                    #Identificar la cancion por nombre y contenido, no por ruta temporal
+                    clave = nombre + ':' + hashlib.sha256(ruta.read_bytes()).hexdigest()
+                    datos, genero, similares, estado, tiempo = consultar(str(ruta), modelo, escalador, entrenamiento, cache, clave)
+                recomendaciones = []
+                for _, fila in similares.iterrows():
+                    recomendaciones.append({
+                        'cancion': Path(fila['ruta']).name,
+                        'genero': str(fila['genero']),
+                        'distancia': float(fila['distancia'])
+                    })
+                resultado = {
+                    'cancion': nombre,
+                    'genero': str(genero),
+                    'caracteristicas': datos,
+                    'recomendaciones': recomendaciones,
+                    'cache_local': estado,
+                    'chord_get': info,
+                    'tiempo_clasificacion_s': tiempo,
+                    'tiempo_antes_post_s': perf_counter() - inicio
+                }
+                salida = Path('resultados_chord')
+                salida.mkdir(exist_ok=True)
+                #Generar un nombre diferente para cada peticion
+                reporte = salida / ('musical_clasificacion_' + Path(nombre).stem + '_' + str(time_ns()) + '.json')
+                with reporte.open('w', encoding='utf-8') as archivo:
+                    json.dump(resultado, archivo, indent=4, ensure_ascii=False)
+                print('Cache local:', estado)
+                print('Cache Chord:', info['cache_hit'])
+                print('Genero:', genero)
+                for campo in ['duracion', 'bpm', 'energia', 'centroide']:
+                    print(campo, ':', round(datos[campo], 4))
+                print(similares.to_string(index=False))
+                print('Tiempo GET (s):', info['tiempo_s'])
+                print('Tiempo clasificacion (s):', tiempo)
+                print('JSON local:', reporte)
+                inicio_post = perf_counter()
+                subir_archivo(reporte)
+                print('Tiempo POST (s):', perf_counter() - inicio_post)
+                print('Resultado guardado en Chord:', reporte.name)
+                print('Tiempo total (s):', perf_counter() - inicio)
+            except (requests.exceptions.RequestException, ValueError, OSError) as error:
+                print('Error:', error)
         elif opcion == '2':
             if cache is not None:
                 print(cache.estadisticas())

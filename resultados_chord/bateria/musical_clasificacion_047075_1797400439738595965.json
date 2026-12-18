@@ -1,0 +1,53 @@
+{
+  "cancion": "047075.mp3",
+  "genero": "Electronic",
+  "caracteristicas": {
+    "duracion": 30.002721088435376,
+    "bpm": 86.1328125,
+    "energia": 0.08358635753393173,
+    "centroide": 2507.939724295146,
+    "mfcc": [
+      -130.602783203125,
+      76.81649017333984,
+      1.7025636434555054,
+      15.650788307189941,
+      -3.755326986312866,
+      2.087409019470215,
+      -8.09389591217041,
+      -2.8616890907287598,
+      -8.496681213378906,
+      -2.4249351024627686,
+      -7.740288734436035,
+      -3.995063543319702,
+      -6.794231414794922
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "047075.mp3",
+      "genero": "Electronic",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "026859.mp3",
+      "genero": "Electronic",
+      "distancia": 1.3793639515806655
+    },
+    {
+      "cancion": "027610.mp3",
+      "genero": "International",
+      "distancia": 1.4555228093421184
+    },
+    {
+      "cancion": "068541.mp3",
+      "genero": "Experimental",
+      "distancia": 1.5087076286441345
+    },
+    {
+      "cancion": "047073.mp3",
+      "genero": "Electronic",
+      "distancia": 1.603048922943176
+    }
+  ],
+  "cache_local": "SIN_CACHE"
+}

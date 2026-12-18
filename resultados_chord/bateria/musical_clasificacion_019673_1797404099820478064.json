@@ -1,0 +1,53 @@
+{
+  "cancion": "019673.mp3",
+  "genero": "Instrumental",
+  "caracteristicas": {
+    "duracion": 30.002721088435376,
+    "bpm": 123.046875,
+    "energia": 0.10514188557863235,
+    "centroide": 1335.6233623507499,
+    "mfcc": [
+      -201.05690002441406,
+      140.0137939453125,
+      26.556884765625,
+      27.569242477416992,
+      -3.9752249717712402,
+      13.574440956115723,
+      -4.661157608032227,
+      1.476101279258728,
+      -6.001814842224121,
+      1.8494383096694946,
+      -3.0485072135925293,
+      -4.171596527099609,
+      -6.4841718673706055
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "019673.mp3",
+      "genero": "International",
+      "distancia": 4.2146848510894035e-08
+    },
+    {
+      "cancion": "110652.mp3",
+      "genero": "Instrumental",
+      "distancia": 1.6517966503022141
+    },
+    {
+      "cancion": "037141.mp3",
+      "genero": "Instrumental",
+      "distancia": 1.708496276207589
+    },
+    {
+      "cancion": "016334.mp3",
+      "genero": "International",
+      "distancia": 1.7280523820527558
+    },
+    {
+      "cancion": "131925.mp3",
+      "genero": "Instrumental",
+      "distancia": 1.7305428447341573
+    }
+  ],
+  "cache_local": "MISS"
+}

@@ -1,0 +1,53 @@
+{
+  "cancion": "133333.mp3",
+  "genero": "Instrumental",
+  "caracteristicas": {
+    "duracion": 30.002721088435376,
+    "bpm": 123.046875,
+    "energia": 0.08051333576440811,
+    "centroide": 861.9496693709985,
+    "mfcc": [
+      -276.82708740234375,
+      214.33419799804688,
+      -1.4445064067840576,
+      -25.927457809448242,
+      -20.3007755279541,
+      4.934487819671631,
+      18.34156608581543,
+      18.159109115600586,
+      -4.433968544006348,
+      -5.621709823608398,
+      -0.9363740086555481,
+      11.838292121887207,
+      10.789958000183105
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "133333.mp3",
+      "genero": "Experimental",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "094411.mp3",
+      "genero": "Electronic",
+      "distancia": 3.267748606741878
+    },
+    {
+      "cancion": "081781.mp3",
+      "genero": "Instrumental",
+      "distancia": 3.6806398980985864
+    },
+    {
+      "cancion": "007011.mp3",
+      "genero": "Electronic",
+      "distancia": 3.8567621049190537
+    },
+    {
+      "cancion": "046157.mp3",
+      "genero": "Electronic",
+      "distancia": 3.9760455121511287
+    }
+  ],
+  "cache_local": "MISS"
+}

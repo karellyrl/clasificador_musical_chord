@@ -1,10 +1,24 @@
+#Entorno virtual y archivos temporales
 venv/
 .venv/
 __pycache__/
 *.pyc
 
+#Archivos de audio y dataset
 dataset/fma_small/
 dataset/fma_metadata/
+canciones100/
+*.mp3
+*.wav
 
+#Archivos de pruebas
 *.zip
-prueba.wav
+*.bin
+
+#Experimentos preliminares
+experimentos_chord.py
+graficar_chord.py
+resultados_chord/piloto_*/
+
+#Variables de entorno
+.env

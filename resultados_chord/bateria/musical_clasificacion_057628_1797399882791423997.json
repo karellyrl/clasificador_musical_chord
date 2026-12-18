@@ -1,0 +1,53 @@
+{
+  "cancion": "057628.mp3",
+  "genero": "Instrumental",
+  "caracteristicas": {
+    "duracion": 29.976598639455784,
+    "bpm": 129.19921875,
+    "energia": 0.10236399620771408,
+    "centroide": 779.6651076261595,
+    "mfcc": [
+      -241.53842163085938,
+      237.18292236328125,
+      -46.16333770751953,
+      -6.437142848968506,
+      34.88589096069336,
+      -12.582991600036621,
+      -4.893970012664795,
+      -3.4994187355041504,
+      -15.791595458984375,
+      -1.9419139623641968,
+      -9.84041690826416,
+      -17.062911987304688,
+      -3.406569242477417
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "057628.mp3",
+      "genero": "Experimental",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "069745.mp3",
+      "genero": "Pop",
+      "distancia": 2.957467150873403
+    },
+    {
+      "cancion": "057626.mp3",
+      "genero": "Experimental",
+      "distancia": 3.047431804917469
+    },
+    {
+      "cancion": "121655.mp3",
+      "genero": "Instrumental",
+      "distancia": 3.049674200124085
+    },
+    {
+      "cancion": "108017.mp3",
+      "genero": "Instrumental",
+      "distancia": 3.1531283250350146
+    }
+  ],
+  "cache_local": "SIN_CACHE"
+}

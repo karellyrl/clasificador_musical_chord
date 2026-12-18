@@ -1,0 +1,53 @@
+{
+  "cancion": "124518.mp3",
+  "genero": "International",
+  "caracteristicas": {
+    "duracion": 29.976598639455784,
+    "bpm": 99.38401442307692,
+    "energia": 0.058481425046920776,
+    "centroide": 2030.4573232076823,
+    "mfcc": [
+      -190.57411193847656,
+      112.60095977783203,
+      -31.997425079345703,
+      25.562379837036133,
+      -10.625961303710938,
+      -5.593726634979248,
+      -6.524707794189453,
+      -9.605878829956055,
+      -3.7063934803009033,
+      -4.693383693695068,
+      -5.649544715881348,
+      -6.637674331665039,
+      -3.0698320865631104
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "124518.mp3",
+      "genero": "Experimental",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "112196.mp3",
+      "genero": "Experimental",
+      "distancia": 1.7054760852538766
+    },
+    {
+      "cancion": "024898.mp3",
+      "genero": "Experimental",
+      "distancia": 1.8290263899299868
+    },
+    {
+      "cancion": "124517.mp3",
+      "genero": "Experimental",
+      "distancia": 1.906148807814913
+    },
+    {
+      "cancion": "060537.mp3",
+      "genero": "International",
+      "distancia": 2.0223506348397926
+    }
+  ],
+  "cache_local": "MISS"
+}

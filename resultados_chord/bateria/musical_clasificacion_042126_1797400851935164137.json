@@ -1,0 +1,53 @@
+{
+  "cancion": "042126.mp3",
+  "genero": "Experimental",
+  "caracteristicas": {
+    "duracion": 30.002721088435376,
+    "bpm": 151.99908088235293,
+    "energia": 0.035271890461444855,
+    "centroide": 1741.0683266054882,
+    "mfcc": [
+      -287.9627685546875,
+      127.22198486328125,
+      -19.35148048400879,
+      11.030631065368652,
+      4.0878496170043945,
+      0.6971791982650757,
+      -5.3720784187316895,
+      5.975806713104248,
+      7.779537200927734,
+      5.015446662902832,
+      -4.556438446044922,
+      0.794666051864624,
+      -3.1731200218200684
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "042126.mp3",
+      "genero": "Experimental",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "042119.mp3",
+      "genero": "Experimental",
+      "distancia": 1.364508660699932
+    },
+    {
+      "cancion": "052446.mp3",
+      "genero": "Instrumental",
+      "distancia": 1.701203061009195
+    },
+    {
+      "cancion": "129039.mp3",
+      "genero": "Instrumental",
+      "distancia": 1.9416524324445918
+    },
+    {
+      "cancion": "054475.mp3",
+      "genero": "International",
+      "distancia": 2.1051435561626657
+    }
+  ],
+  "cache_local": "MISS"
+}

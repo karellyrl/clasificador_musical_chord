@@ -1,0 +1,53 @@
+{
+  "cancion": "115176.mp3",
+  "genero": "Instrumental",
+  "caracteristicas": {
+    "duracion": 29.976598639455784,
+    "bpm": 107.666015625,
+    "energia": 0.1501798927783966,
+    "centroide": 979.803791121127,
+    "mfcc": [
+      -264.2492370605469,
+      153.20574951171875,
+      34.96714782714844,
+      -5.856799125671387,
+      15.989418983459473,
+      7.908398151397705,
+      1.5420706272125244,
+      2.765641689300537,
+      6.331676483154297,
+      -0.5992856025695801,
+      -4.758438587188721,
+      4.095900058746338,
+      2.4256699085235596
+    ]
+  },
+  "recomendaciones": [
+    {
+      "cancion": "115176.mp3",
+      "genero": "Instrumental",
+      "distancia": 0.0
+    },
+    {
+      "cancion": "145476.mp3",
+      "genero": "Instrumental",
+      "distancia": 0.6925677177487797
+    },
+    {
+      "cancion": "141297.mp3",
+      "genero": "Instrumental",
+      "distancia": 2.266772175534092
+    },
+    {
+      "cancion": "129040.mp3",
+      "genero": "Instrumental",
+      "distancia": 2.358167855854747
+    },
+    {
+      "cancion": "116466.mp3",
+      "genero": "Instrumental",
+      "distancia": 2.4112413817272307
+    }
+  ],
+  "cache_local": "MISS"
+}
